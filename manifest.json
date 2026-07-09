@@ -1,0 +1,37 @@
+{
+  "business": "Custom Coach Auto Body",
+  "vertical": "auto",
+  "category": "Auto body",
+  "city": "Upper Darby PA",
+  "slug": "custom-coach-auto-body",
+  "art_direction": "Charcoal garage with electric lime accents; tech-forward sans",
+  "theme_key": "charcoal-lime",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#161816",
+    "paper": "#F6F7F2",
+    "accent": "#B8E63A",
+    "secondary": "#3D8BFF"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(610) 449-7200",
+    "address": "7521 West Chester Pike, Upper Darby PA 19082",
+    "email": "customcoachautobody@yahoo.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
